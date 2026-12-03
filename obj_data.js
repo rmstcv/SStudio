@@ -41,8 +41,10 @@ import { GetPrior } from "./pages/Lib/GetPrior.js";
 //SurveySystem
 import { SurveyTestingPage } from "./pages/SSystem/SurveyTesting.js";
 import { CreateQuotasPage } from "./pages/SSystem/CreateQuotas.js";
-import { CreateProject} from "./pages/SSystem/CreateProject.js";
-import { CreateSurvey} from "./pages/SSystem/CreateSurvey.js";
+import { CreateProject } from "./pages/SSystem/CreateProject.js";
+import { CreateSurvey } from "./pages/SSystem/CreateSurvey.js";
+import { NewСhanges } from "./pages/SSystem/NewСhanges.js";
+import { Notes } from "./pages/SSystem/Notes.js";
 
 
 //Prop
@@ -150,6 +152,8 @@ const SurveySystem = [
     CreateProject,
     CreateSurvey,
     ...CreateQuotasPage,
+    NewСhanges,
+    Notes
 ];
 
 

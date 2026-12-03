@@ -61,7 +61,9 @@ const HEADER_NAV_ITEMS = [
       SurveyTesting,
       CreateProject,
       CreateSurvey,
-      CreateQuotas
+      CreateQuotas,
+      NewСhanges,
+      Notes
     `
   },
     {

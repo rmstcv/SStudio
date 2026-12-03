@@ -12,7 +12,10 @@ const data_descr_TestingStart = `
 `;
 
 const data_descr_TestingFuncIsTesting = `${globalVars.textTagOpen}
-В Вопросе в <b>скрипты перед показом</b> вызвать функцию:<br><br>${globalVars.textTagClose}
+В Вопросе в <b>скрипты перед показом</b> вызвать функцию:<br><br>${globalVars.textTagClose}4
+${globalVars.textSubTagOpen}
+Появился новый нативный функционал - ВЕРНУТЬСЯ К ПОСЛЕДНЕМУ ВОПРОСУ. В связи с этим функцию testAnswered(Q) можно не использовать.
+${globalVars.textSubTagClose}
 ${globalVars.codeTextTagOpen}return testAnswered(Q);
 ${globalVars.codeTextTagClose}
 `;
